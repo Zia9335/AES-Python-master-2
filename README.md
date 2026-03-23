@@ -128,23 +128,6 @@ For real applications, use maintained cryptographic libraries such as PyCA crypt
 
 The AES implementation is based on work by Bo Zhu (2012), released under the MIT License terms included in this repository source headers.
 
-Please keep original copyright and permission notices when redistributing.
-
-## Publishing On GitHub (Quick Checklist)
-
-1. Verify local files:
-     - Keep source and docs.
-     - Remove temporary files you do not want public.
-2. Confirm no secrets are present (keys, tokens, credentials).
-3. Commit and push:
-
-```bash
-git add .
-git commit -m "Add complete project README"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
-```
 
 4. In your repository settings, add topics like: `aes`, `cryptography`, `python`, `education`.
 
